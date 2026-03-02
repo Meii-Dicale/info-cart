@@ -1,0 +1,96 @@
+@import './base.css';
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  #app {
+    padding: 0 2rem;
+  }
+}
+
+/* Cartes en fond légèrement transparent (effet verre dépoli) */
+.card-glass {
+  background: rgba(255, 255, 255, 0.12) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.card-glass .v-card-title,
+.card-glass .v-card-subtitle,
+.card-glass .v-card-text,
+.card-glass .v-list-item-title,
+.card-glass .v-list-item-subtitle,
+.card-glass .v-alert__content {
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Liste dans les cartes glass : fond transparent, pas de fond blanc */
+.card-glass .v-list,
+.card-glass .v-list-item {
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+.card-glass .v-list-item-title,
+.card-glass .v-list-item-subtitle {
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.card-glass .v-field__input,
+.card-glass .v-label {
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.card-glass .v-field__outline {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.card-glass .v-btn:not(.v-btn--variant-outlined):not(.v-btn--variant-text) {
+  background: rgba(255, 255, 255, 0.25) !important;
+  color: rgba(255, 255, 255, 0.98) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.card-glass .v-btn.v-btn--variant-outlined {
+  border-color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.98) !important;
+}
+
+/* Alertes avec fond transparent */
+.card-glass.v-alert {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+.card-glass.v-alert.v-alert--variant-tonal.v-alert--type-error {
+  border-left: 4px solid rgba(244, 67, 54, 0.9);
+}
+.card-glass.v-alert.v-alert--variant-tonal.v-alert--type-info {
+  border-left: 4px solid rgba(33, 150, 243, 0.9);
+}
+
+/* Boutons harmonisés sur le fond */
+.card-glass-btn,
+.main-overlay .v-btn.v-btn--variant-flat:not(.v-btn--variant-outlined) {
+  background: rgba(255, 255, 255, 0.28) !important;
+  color: rgba(255, 255, 255, 0.98) !important;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
